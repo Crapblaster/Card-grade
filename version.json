@@ -1,6 +1,6 @@
 {
-  "version": "1.7",
-  "apk": "https://github.com/Crapblaster/Card-grade/raw/main/CardGrade-4.apk",
+  "version": "1.10",
+  "apk": "https://github.com/Crapblaster/Card-grade/raw/main/CardGrade.apk",
   "apkKeys": "https://github.com/Crapblaster/Card-grade/raw/main/CardGrade-Keys.apk",
-  "notes": "Card names are read better, and the app now checks for updates."
+  "notes": "The app now finds new updates in any update file you upload. This is a one-time install by hand."
 }
