@@ -1,6 +1,6 @@
 {
-  "version": "1.13",
+  "version": "1.14",
   "apk": "https://github.com/Crapblaster/Card-grade/raw/main/CardGrade.apk",
   "apkKeys": "https://github.com/Crapblaster/Card-grade/raw/main/CardGrade-Keys.apk",
-  "notes": "Card Ladder is now in the list of price sites. Card name reading is fixed when the front and back photos are read together."
+  "notes": "Card name reading is better. Junk words from the photo no longer go into the card name box. The reader does an extra pass on the bottom of the card photo, where the player name is printed. Topps Update is read from UPDATE SERIES on the card back."
 }
