@@ -1,6 +1,6 @@
 {
-  "version": "1.11",
+  "version": "1.12",
   "apk": "https://github.com/Crapblaster/Card-grade/raw/main/CardGrade.apk",
   "apkKeys": "https://github.com/Crapblaster/Card-grade/raw/main/CardGrade-Keys.apk",
-  "notes": "Add a photo of the back of the card. The app now reads the year, brand, serial number and special card from the back. It also gives a tip to show all four card edges for centering."
+  "notes": "Check sold prices on more sites: 130point, Goldin, Fanatics Collect and Heritage, plus MySlabs and COMC for cards for sale now. New price chart of the last 90 days when a CompsAPI key is set."
 }
