@@ -1,6 +1,6 @@
 {
-  "version": "1.14",
+  "version": "1.15",
   "apk": "https://github.com/Crapblaster/Card-grade/raw/main/CardGrade.apk",
   "apkKeys": "https://github.com/Crapblaster/Card-grade/raw/main/CardGrade-Keys.apk",
-  "notes": "Card name reading is better. Junk words from the photo no longer go into the card name box. The reader does an extra pass on the bottom of the card photo, where the player name is printed. Topps Update is read from UPDATE SERIES on the card back."
+  "notes": "New: a Grade or sell? suggestion under the sold prices. A Copy a listing button makes a ready sale title and start price. My cards shows the total value of your saved cards. The web app now shows Refresh now as soon as a new version is on the site."
 }
