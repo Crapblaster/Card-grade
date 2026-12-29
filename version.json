@@ -1,6 +1,6 @@
 {
-  "version": "1.15",
+  "version": "1.17",
   "apk": "https://github.com/Crapblaster/Card-grade/raw/main/CardGrade.apk",
   "apkKeys": "https://github.com/Crapblaster/Card-grade/raw/main/CardGrade-Keys.apk",
-  "notes": "New: a Grade or sell? suggestion under the sold prices. A Copy a listing button makes a ready sale title and start price. My cards shows the total value of your saved cards. The web app now shows Refresh now as soon as a new version is on the site."
+  "notes": "New: card name and brand reading is fixed. The photo reader uses the more accurate text model and reads the brand logo and the white player name together, so the Ryan Ward card reads Topps and Ryan Ward. Add the back photo to get the year and set (2026 Topps Update)."
 }
