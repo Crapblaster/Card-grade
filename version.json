@@ -1,6 +1,6 @@
 {
-  "version": "1.17",
+  "version": "1.18",
   "apk": "https://github.com/Crapblaster/Card-grade/raw/main/CardGrade.apk",
   "apkKeys": "https://github.com/Crapblaster/Card-grade/raw/main/CardGrade-Keys.apk",
-  "notes": "New: card name and brand reading is fixed. The photo reader uses the more accurate text model and reads the brand logo and the white player name together, so the Ryan Ward card reads Topps and Ryan Ward. Add the back photo to get the year and set (2026 Topps Update)."
+  "notes": "New: tap any value the photo reader filled (year, brand, player name, special card, serial number) to change it. Quick buttons mark Rookie, Auto, Numbered or Refractor cards. The front reader also checks the top of the card for the brand logo. A Next: add the back photo button sits under the grade. My cards now has search, sort, and a copy-paste backup and restore."
 }
